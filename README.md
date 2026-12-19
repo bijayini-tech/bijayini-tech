@@ -1,16 +1,17 @@
-## Hi there 👋
+# Bijayini Dash — Senior SDET
 
-<!--
-**bijayini-tech/bijayini-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior SDET | Playwright · Cypress · Appium | Mobile Automation | Framework Strategy | TypeScript · Java · Dart | CI/CD | Flutter Development
 
-Here are some ideas to get you started:
+- 11+ years in test automation across fintech, banking, payments and enterprise platforms
+- Mobile automation (Flutter/Dart, Appium) and web automation (Playwright, Cypress)
+- Framework design from scratch: Page Object Model, test data, reporting, flaky-test reduction
+- API testing and CI/CD quality gates
+- Team results include mobile automation coverage 0% → 50% in six months, and web pipeline pass rates 45% → 91%+
+- Based in London, UK
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Building small, clean automation examples in Playwright/TypeScript and Java
+- Practising live-coding patterns for automation interviews
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/bijayinidash1
